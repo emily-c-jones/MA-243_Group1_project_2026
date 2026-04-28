@@ -3,7 +3,7 @@
 This repository contains MATLAB scripts for simulating various epidemiological models and mitigation strategies for the Year 2 Maths Group Project.
 
 ## Overview
-This project models the spread of animal flu outbreaks using compartmental epidemiological models to evaluate the effectiveness of different intervention methods.
+This project models the spread of animal flu outbreaks using compartmental epidemiological models and evaluates the effectiveness of different intervention methods.
 
 ## Models included
 - SIR model
